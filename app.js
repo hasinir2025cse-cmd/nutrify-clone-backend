@@ -13,6 +13,10 @@ app.use(express.json());
 app.use(helmet());
 app.use(cors());
 
+app.get('/', (req, res) => {
+    res.send("Nutrify Backend Architecture API is Live!");
+});
+
 app.use('/api/users', userRoutes);
 app.use('/api/foods', foodRoutes);
 app.use('/api/track', trackRoutes);
